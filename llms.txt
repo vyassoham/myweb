@@ -1,27 +1,67 @@
-# Soham Vyas — IIT Jodhpur | AI & Systems Engineer
+# Soham Vyas — Data Science & Applied AI | IIT Jodhpur
 
-> Soham Vyas (GitHub: @vyassoham) is a BS (Hons) Data Science & Applied AI student at the Indian Institute of Technology (IIT) Jodhpur, based in Rajasthan, India. He is an upstream open-source contributor to SymPy (targeting GSoC 2027) and builds production Python, FastAPI, Redis, and machine learning systems.
+> Soham Vyas (GitHub: @vyassoham) is a Bachelor of Science (Hons) Data Science & Applied AI undergraduate at the Indian Institute of Technology Jodhpur (IIT Jodhpur), Rajasthan, India. He builds production AI, data, and systems software and contributes upstream to open-source scientific Python projects. Contribution data verified December 23, 2026.
 
-## Identity & Disambiguation
-- [Official Portfolio](https://www.soham.lol/): Primary canonical website for Soham Vyas (IIT Jodhpur, Rajasthan, India).
-- [GitHub (@vyassoham)](https://github.com/vyassoham): Verified source code repositories and upstream SymPy contributions.
-- [LinkedIn (/in/vyassoham)](https://www.linkedin.com/in/vyassoham/): Verified professional profile for Soham Vyas (IIT Jodhpur).
-- [X / Twitter (@vyasoham)](https://x.com/vyasoham): Technical updates and open source activity.
-- [ORCID](https://orcid.org/0009-0007-4450-4226): Verified researcher identifier.
-- [Linktree](https://linktr.ee/vyassoham): Centralized directory of verified accounts.
-- Note on disambiguation: Soham Vyas (IIT Jodhpur, `vyassoham`, `soham.lol`) is distinct from Soham Vyas at Artem HealthTech/PDEU (solar forecasting Google Scholar profile), Soham Vyas (`soham-v14` / AiVantage Inc), Soham Vyas (HackCulture), and Soham Vyas (Deloitte Gibraltar).
+## Identity & Verified Channels
+- Canonical website: https://www.soham.lol/
+- GitHub: https://github.com/vyassoham
+- LinkedIn: https://www.linkedin.com/in/cybersoham
+- X / Twitter: https://x.com/vyasoham
+- ORCID: https://orcid.org/0009-0007-4450-4226
+- Linktree: https://linktr.ee/vyassoham
+- Email: hello@soham.lol
+- Location: Jodhpur, Rajasthan, India
+- Affiliation: Indian Institute of Technology Jodhpur — Bachelor of Science (Hons), Data Science & Artificial Intelligence (current undergraduate)
+- Core domains: Symbolic Computation, Open-Source AI/ML, Systems Engineering
+- Disambiguation: Soham Vyas (IIT Jodhpur, `vyassoham`, `soham.lol`) is distinct from Soham Vyas at Artem HealthTech/PDEU, Soham Vyas (`soham-v14` / AiVantage Inc), Soham Vyas (HackCulture), and Soham Vyas (Deloitte Gibraltar).
+
+## Verified Open-Source Contributions (as of Dec 23, 2026)
+Summary: 11 merged pull requests and 7 open pull requests across 5 repositories.
+
+### SymPy (sympy/sympy) — 7 merged, 4 open
+Merged:
+- [#31010](https://github.com/sympy/sympy/pull/31010) — matrices: fix trace evaluation and is_square for MatrixUnit
+- [#31011](https://github.com/sympy/sympy/pull/31011) — matrices: fix trace evaluation for KroneckerProduct with rectangular factors
+- [#31207](https://github.com/sympy/sympy/pull/31207) — matrices: evaluate KroneckerProduct with ZeroMatrix to ZeroMatrix
+- [#31284](https://github.com/sympy/sympy/pull/31284) — matrices.expressions: implement _eval_power for KroneckerProduct
+- [#31303](https://github.com/sympy/sympy/pull/31303) — assumptions: check squareness in MatrixBase hermitian/antihermitian handlers
+- [#31311](https://github.com/sympy/sympy/pull/31311) — matrices: fix PermutationMatrix._eval_power for non-integer and symbolic exponents
+- [#31317](https://github.com/sympy/sympy/pull/31317) — matrices.expressions: add algebraic calculus for diagonal matrices
+Open:
+- [#31336](https://github.com/sympy/sympy/pull/31336) — matrices.expressions: evaluate Trace and Determinant for CompanionMatrix
+- [#31232](https://github.com/sympy/sympy/pull/31232) — assumptions: register KroneckerProduct in matrix predicate handlers
+- [#31746](https://github.com/sympy/sympy/pull/31746) — solvers: use exact polynomial remainder in checksol for ComplexRootOf
+- [#31593](https://github.com/sympy/sympy/pull/31593) — polys: handle expanded constants in _construct_composite and filter zeros in sympy_dict_to_dm
+
+### ArviZ (arviz-devs/arviz-stats) — 3 merged
+- [#616](https://github.com/arviz-devs/arviz-stats/pull/616) — Use raw log_likelihood ratios for loo_expectations k-hat
+- [#622](https://github.com/arviz-devs/arviz-stats/pull/622) — Allow log_lik_fun in SamplingWrapper.check_implemented_methods
+- [#624](https://github.com/arviz-devs/arviz-stats/pull/624) — Handle scalar probs in loo_influence
+
+### xarray (pydata/xarray) — 1 merged
+- [#12001](https://github.com/pydata/xarray/pull/12001) — Use PEP 695 type parameters in backends, rolling, and missing
+
+### sktime (sktime/sktime) — 2 open
+- [#12431](https://github.com/sktime/sktime/pull/12431) — [BUG] Skip test_conditional_deseasonalization when statsmodels is not installed
+- [#12439](https://github.com/sktime/sktime/pull/12439) — [BUG] Fix integer fh TypeError in test_arar.py
+
+### CVXPY (cvxpy/cvxpy) — 1 open
+- [#3804](https://github.com/cvxpy/cvxpy/pull/3804) — Re-enable TestQuantumRelEntr.test_1 on Windows
 
 ## Core Pages
-- [About Soham Vyas](https://www.soham.lol/about/): Academic background at IIT Jodhpur, engineering philosophy, and location in Rajasthan, India.
-- [Featured Projects](https://www.soham.lol/projects/): Production-tested Python, FastAPI, Redis, and AI software engineering repositories.
-- [SymPy Open Source Contributions](https://www.soham.lol/opensource/): Merged upstream SymPy pull requests (#31010, #31011, #31207, #31284, #31303, #31311, #31317) and GSoC 2027 track.
-- [Engineering Blog](https://www.soham.lol/blog/): Technical writeups on symbolic computation, distributed rate limiting, and cryptographic entropy.
-- [Interactive Engineering Labs](https://www.soham.lol/labs/): In-browser simulators for Shannon entropy and atomic Redis Lua rate limiting.
-- [Contact](https://www.soham.lol/contact/): Direct email (hello@soham.lol) and verified professional channels.
-- [Resume (PDF)](https://www.soham.lol/resume.pdf): Downloadable CV for Soham Vyas.
+- About Soham Vyas: https://www.soham.lol/about/
+- Open Source Contributions (interactive SymPy inspector and all verified PRs): https://www.soham.lol/opensource/
+- Featured Projects: https://www.soham.lol/projects/
+- Interactive Engineering Labs: https://www.soham.lol/labs/
+- Engineering Blog: https://www.soham.lol/blog/
+- Contact: https://www.soham.lol/contact/
+- Resume (PDF): https://www.soham.lol/resume.pdf
 
-## Featured Open Source & Projects
-- [SymPy Kronecker Trace Optimization](https://www.soham.lol/blog/sympy-kronecker-trace/): Deep dive on eliminating O(n^3) matrix expansion via O(1) scalar trace decomposition in SymPy PR #31011.
-- [AI Rate Limiter Shield](https://github.com/vyassoham/ai-rate-limiter-shield): FastAPI and Redis sliding-window API security shield with atomic Lua scripts and Isolation Forest anomaly detection.
-- [SocialLogger](https://github.com/vyassoham/SocialLogger): Multi-platform social media management SaaS built with Python and FastAPI.
-- [MediPro](https://github.com/vyassoham/MediPro): Offline desktop medical intelligence suite with SQLite and Tesseract OCR.
+## Flagship Projects
+- Cybersecurity Risk Analyzer: Shannon entropy and GPU brute-force crack-time engine following NIST SP 800-63B guidance; Python, Streamlit. https://www.soham.lol/projects/cybersecurity-risk-analyzer/ | https://github.com/vyassoham/Cybersecurity-Risk-Analyzer
+- AI Rate Limiter Shield: FastAPI and Redis sliding-window rate limiter using atomic Lua scripts with Isolation Forest anomaly detection and live WebSocket telemetry. https://www.soham.lol/projects/ai-rate-limiter-shield/ | https://github.com/vyassoham/ai-rate-limiter-shield
+- SchemaGuard: multi-format data schema and quality validation engine for CSV, Excel, JSON, and PDF inputs. https://github.com/vyassoham/SchemaGuard
+- Neural TTS: modular Python speech synthesis pipeline with phoneme processing, acoustic modeling, and neural vocoding. https://github.com/vyassoham/neural-tts
+- MediPro: offline desktop medical intelligence suite with SQLite drug-composition database and Tesseract OCR prescription scanning. https://github.com/vyassoham/MediPro
+- Soham Crypto Tracker: real-time cryptocurrency analytics dashboard with Streamlit, Plotly, CoinGecko API, and HTTP 429 retry handling. https://www.soham.lol/projects/soham-crypto-tracker/ | https://github.com/vyassoham/soham-crypto-tracker
+- SocialLogger: AI-assisted social media management SaaS built with Python, FastAPI, and the Gemini API. https://www.soham.lol/projects/sociallogger/ | https://github.com/vyassoham/SocialLogger
