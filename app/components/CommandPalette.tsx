@@ -1,15 +1,13 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Search, X, ArrowRight, FileText, Mail, Github, Terminal, Calculator, ShieldCheck, Sparkles, Code2, Sun } from "lucide-react";
-import { applyTheme } from "./ThemeToggle";
-
+import { Search, X, ArrowRight, FileText, Mail, Github, Terminal, Calculator, ShieldCheck, Sparkles, Code2, type LucideIcon } from "lucide-react";
 interface CommandItem {
   id: string;
   category: "Navigation" | "Interactive Labs" | "Quick Actions";
   title: string;
   subtitle: string;
-  icon: React.ElementType;
+  icon: LucideIcon;
   action: () => void;
 }
 
@@ -143,18 +141,6 @@ export default function CommandPalette(): React.JSX.Element | null {
       subtitle: "Direct email, GitHub, LinkedIn, and campus details",
       icon: Mail,
       action: () => scrollToSection("contact"),
-    },
-    {
-      id: "action-theme",
-      category: "Quick Actions",
-      title: "Toggle Light / Dark Theme",
-      subtitle: "Switch between Cyberpunk Obsidian Dark and Crisp Swiss Light mode",
-      icon: Sun,
-      action: () => {
-        setIsOpen(false);
-        const isLight = document.documentElement.classList.contains("light");
-        applyTheme(isLight ? "dark" : "light");
-      },
     },
     {
       id: "action-copy-email",

@@ -1,13 +1,13 @@
 "use client";
 
 import React from "react";
-import { Code2, Cpu, Server, Database, Layout, Terminal } from "lucide-react";
+import { Code2, Cpu, Server, Database, Layout, Terminal, type LucideIcon } from "lucide-react";
 import TiltCard from "./TiltCard";
 import ScrollReveal from "./ScrollReveal";
 
 interface SkillCategory {
   title: string;
-  icon: React.ElementType;
+  icon: LucideIcon;
   description: string;
   skills: string[];
   color: string;

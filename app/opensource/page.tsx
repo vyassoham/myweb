@@ -9,23 +9,23 @@ import InteractiveBackground from "../components/InteractiveBackground";
 import CommandPalette from "../components/CommandPalette";
 
 export const metadata: Metadata = {
-  title: "SymPy Open Source & GSoC '27",
+  title: "Open Source Contributions — SymPy, ArviZ & xarray",
   description:
-    "Upstream contributions to SymPy computer algebra system by Soham Vyas at IIT Jodhpur. 7 officially merged PRs (#31317, #31311, #31303, #31284, #31207, #31011, #31010) in matrix expressions, assumptions, and tensor algebra.",
+    "Verified December 2026 open-source contributions by Soham Vyas at IIT Jodhpur: 7 merged and 4 open SymPy PRs, 3 merged ArviZ PRs, 1 merged xarray PR, plus open PRs in sktime and CVXPY.",
   alternates: {
     canonical: "https://www.soham.lol/opensource/",
   },
   openGraph: {
-    title: "SymPy Open Source & GSoC 2027 | Soham Vyas — IIT Jodhpur",
+    title: "Open Source Contributions — SymPy, ArviZ & xarray | Soham Vyas",
     description:
-      "Upstream contributions to SymPy computer algebra system by Soham Vyas at IIT Jodhpur. Officially merged PRs #31317, #31311, #31303, #31284, #31207, #31011, and #31010 by core maintainer S.Y. Lee.",
+      "Upstream PRs by Soham Vyas: 7 merged SymPy PRs (#31317, #31311, #31303, #31284, #31207, #31011, #31010), 4 open SymPy PRs, 3 merged ArviZ PRs, and 1 merged xarray PR.",
     url: "https://www.soham.lol/opensource/",
     images: [{ url: "https://www.soham.lol/assets/og/og-opensource.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SymPy Open Source & GSoC 2027 | Soham Vyas — IIT Jodhpur",
-    description: "Upstream SymPy symbolic mathematics contributions by Soham Vyas.",
+    title: "Open Source Contributions — SymPy, ArviZ & xarray | Soham Vyas",
+    description: "Upstream open-source contributions by Soham Vyas at IIT Jodhpur, verified December 2026.",
     images: ["https://www.soham.lol/assets/og/og-opensource.png"],
   },
 };
@@ -37,10 +37,13 @@ const openSourceSchema = {
       "@type": "ItemPage",
       "@id": "https://www.soham.lol/opensource/#webpage",
       "url": "https://www.soham.lol/opensource/",
-      "name": "SymPy Open Source & GSoC 2027 | Soham Vyas",
+      "name": "Open Source Contributions — SymPy, ArviZ & xarray | Soham Vyas",
       "description":
-        "Upstream contributions to SymPy computer algebra system by Soham Vyas at IIT Jodhpur.",
+        "Verified December 2026 upstream contributions by Soham Vyas: 7 merged SymPy PRs, 4 open SymPy PRs, 3 merged ArviZ PRs, 1 merged xarray PR, and open PRs in sktime and CVXPY.",
       "isPartOf": { "@id": "https://www.soham.lol/#website" },
+      "about": { "@id": "https://www.soham.lol/#person" },
+      "mainEntity": { "@id": "https://www.soham.lol/#person" },
+      "dateModified": "2026-12-23",
       "breadcrumb": {
         "@type": "BreadcrumbList",
         "@id": "https://www.soham.lol/opensource/#breadcrumb",
@@ -64,7 +67,7 @@ export default function OpenSourcePage(): React.JSX.Element {
       <CommandPalette />
       <Navigation />
       <main className="flex-1 pt-28">
-        <h1 className="sr-only">SymPy Open Source Contributions &amp; GSoC — Soham Vyas</h1>
+        <h1 className="sr-only">Open Source Contributions — SymPy, ArviZ, xarray, sktime &amp; CVXPY — Soham Vyas</h1>
         <div className="max-w-7xl mx-auto px-6 py-2">
           <nav aria-label="Breadcrumb" className="flex items-center gap-3 text-xs font-medium text-zinc-400">
             <Link

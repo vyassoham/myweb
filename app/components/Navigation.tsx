@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Github, Check, Copy, Menu, X, FileText } from "lucide-react";
-import ThemeToggle from "./ThemeToggle";
 
 const NAV_LINKS = [
   { name: "About", href: "/about/" },
@@ -133,9 +132,6 @@ export default function Navigation(): React.JSX.Element {
 
         {/* Desktop Actions */}
         <div className="hidden md:flex items-center gap-2.5">
-          {/* Light / Dark Mode Theme Switcher */}
-          <ThemeToggle />
-
           <button
             onClick={copyEmail}
             className="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold rounded-lg bg-white/[0.05] border border-white/[0.1] text-zinc-200 hover:bg-white/[0.1] hover:text-white transition-all cursor-pointer"
@@ -171,9 +167,8 @@ export default function Navigation(): React.JSX.Element {
           </a>
         </div>
 
-        {/* Mobile Header Right: Theme Toggle & Hamburger */}
+        {/* Mobile Header Right: Hamburger */}
         <div className="flex md:hidden items-center gap-2">
-          <ThemeToggle />
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="p-2 text-zinc-300 hover:text-white"

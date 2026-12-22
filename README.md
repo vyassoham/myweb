@@ -21,7 +21,7 @@ Live Production URL: **[https://soham.lol](https://soham.lol)**
 
 1. **Hero & Identity**: Animated role carousel, IIT Jodhpur academic credentials, professional summary, and direct social links.
 2. **Featured Engineering Projects**: Showcases real, test-verified repositories:
-   - **`Cybersecurity-Risk-Analyzer`** (⭐ 22 Stars): Real-time password cracking time calculator and interactive risk scoring.
+   - **`Cybersecurity-Risk-Analyzer`** (⭐ 31 Stars): Real-time password cracking time calculator and interactive risk scoring.
    - **`ai-rate-limiter-shield`**: Production API gateway rate limiter with atomic Lua sliding window in Redis and Isolation Forest ML.
    - **`SchemaGuard`**: Universal automated data schema & quality validation engine across CSV, Excel, JSON, and PDF (25/25 tests).
    - **`neural-tts`**: Modular Python speech synthesis with acoustic model, neural vocoder, and audio DSP.

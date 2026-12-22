@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Outfit } from "next/font/google";
+import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import ScrollProgress from "./components/ScrollProgress";
 import CustomCursor from "./components/CustomCursor";
 import "./globals.css";
@@ -10,20 +10,26 @@ const inter = Inter({
   display: "swap",
 });
 
-const outfit = Outfit({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-outfit",
+  variable: "--font-space",
+  display: "swap",
+});
+
+const jetBrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.soham.lol"),
   title: {
-    default: "Soham Vyas — IIT Jodhpur | AI Systems Engineer",
+    default: "Soham Vyas — Data Science & Applied AI | IIT Jodhpur",
     template: "%s | Soham Vyas",
   },
   description:
-    "Undergraduate in Data Science & AI at IIT Jodhpur. Building production AI systems, atomic Redis rate limiters, and upstream SymPy computer algebra.",
+    "Official portfolio of Soham Vyas, a Data Science & Applied AI undergraduate at IIT Jodhpur building AI systems, open-source tools and SymPy computer algebra.",
   keywords: [
     "Soham Vyas",
     "vyassoham",
@@ -38,6 +44,11 @@ export const metadata: Metadata = {
     "IIT Jodhpur Data Science",
     "IIT Jodhpur AI",
     "SymPy Contributor",
+    "Symbolic Computation",
+    "Open-Source AI/ML",
+    "Systems Engineering",
+    "ArviZ",
+    "xarray",
     "GSoC 2027",
     "Cybersecurity Risk Analyzer",
     "AI Rate Limiter Shield",
@@ -48,7 +59,7 @@ export const metadata: Metadata = {
     "Redis",
   ],
   alternates: {
-    canonical: "/",
+    canonical: "https://www.soham.lol/",
   },
   authors: [{ name: "Soham Vyas", url: "https://www.soham.lol" }],
   creator: "Soham Vyas",
@@ -61,25 +72,25 @@ export const metadata: Metadata = {
     type: "profile",
     locale: "en_US",
     url: "https://www.soham.lol/",
-    title: "Soham Vyas — IIT Jodhpur | AI & Systems Engineer",
+    title: "Soham Vyas — Data Science & Applied AI | IIT Jodhpur",
     description:
-      "Data Science & AI student at IIT Jodhpur. Upstream SymPy contributor building production AI systems and atomic Redis rate limiters.",
+      "Data Science & Applied AI undergraduate at IIT Jodhpur. Upstream open-source contributor to SymPy, ArviZ and xarray building production AI systems.",
     siteName: "Soham Vyas",
     images: [
       {
-        url: "/assets/og-image.png",
+        url: "https://www.soham.lol/assets/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Soham Vyas — IIT Jodhpur | AI & Systems Engineer",
+        alt: "Soham Vyas — Data Science & Applied AI at IIT Jodhpur",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Soham Vyas — IIT Jodhpur | AI & Systems Engineer",
+    title: "Soham Vyas — Data Science & Applied AI | IIT Jodhpur",
     description:
-      "Data Science & AI student at IIT Jodhpur. Upstream SymPy contributor building production AI systems and atomic Redis rate limiters.",
-    images: ["/assets/og-image.png"],
+      "Data Science & Applied AI undergraduate at IIT Jodhpur. Upstream open-source contributor to SymPy, ArviZ and xarray building production AI systems.",
+    images: ["https://www.soham.lol/assets/og-image.png"],
     creator: "@vyasoham",
   },
   robots: {
@@ -102,7 +113,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
-  themeColor: "#07070a",
+  themeColor: "#04050a",
 };
 
 const jsonLd = {
@@ -111,122 +122,127 @@ const jsonLd = {
     {
       "@type": "WebSite",
       "@id": "https://www.soham.lol/#website",
-      "url": "https://www.soham.lol/",
-      "name": "Soham Vyas — IIT Jodhpur | Official Portfolio",
-      "description":
-        "Official portfolio of Soham Vyas, Bachelor of Science (Hons) in Data Science & AI at the Indian Institute of Technology (IIT) Jodhpur.",
-      "publisher": { "@id": "https://www.soham.lol/#person" },
-      "inLanguage": "en-US",
+      url: "https://www.soham.lol/",
+      name: "Soham Vyas — Official Portfolio",
+      alternateName: ["soham.lol", "Soham Vyas Portfolio"],
+      description:
+        "Official portfolio of Soham Vyas, a Data Science & Applied AI undergraduate at the Indian Institute of Technology Jodhpur, open-source contributor, and systems builder.",
+      publisher: { "@id": "https://www.soham.lol/#person" },
+      inLanguage: "en-US",
     },
     {
       "@type": "Person",
       "@id": "https://www.soham.lol/#person",
-      "name": "Soham Vyas",
-      "alternateName": ["vyassoham", "Soham Vyas IIT Jodhpur"],
-      "url": "https://www.soham.lol/",
-      "image": "https://www.soham.lol/assets/soham-vyas.webp",
-      "email": "mailto:hello@soham.lol",
-      "jobTitle": "AI & Data Science Student, Software Developer & Open-Source Contributor",
-      "description":
-        "BS (Hons) Data Science & Applied AI student at IIT Jodhpur based in Rajasthan, India. Open-source contributor to SymPy and developer of production Python, FastAPI, Redis, and ML systems.",
-      "address": {
+      name: "Soham Vyas",
+      givenName: "Soham",
+      familyName: "Vyas",
+      alternateName: ["vyassoham", "Soham Vyas IIT Jodhpur"],
+      url: "https://www.soham.lol/",
+      image: "https://www.soham.lol/assets/soham-vyas.webp",
+      email: "mailto:hello@soham.lol",
+      jobTitle:
+        "Data Science & Applied AI Undergraduate, Software Developer & Open-Source Contributor",
+      description:
+        "Bachelor of Science (Hons) in Data Science & Artificial Intelligence student at IIT Jodhpur based in Rajasthan, India. Open-source contributor to SymPy, ArviZ, and xarray building production AI, data, and systems software.",
+      address: {
         "@type": "PostalAddress",
-        "addressLocality": "Jodhpur",
-        "addressRegion": "Rajasthan",
-        "addressCountry": "IN",
+        addressLocality: "Jodhpur",
+        addressRegion: "Rajasthan",
+        addressCountry: "IN",
       },
-      "affiliation": {
+      affiliation: {
         "@type": "CollegeOrUniversity",
-        "name": "Indian Institute of Technology Jodhpur",
-        "alternateName": "IIT Jodhpur",
-        "sameAs": "https://www.iitj.ac.in/",
-        "url": "https://www.iitj.ac.in/",
+        name: "Indian Institute of Technology Jodhpur",
+        alternateName: "IIT Jodhpur",
+        sameAs: "https://www.iitj.ac.in/",
+        url: "https://www.iitj.ac.in/",
       },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Indian Institute of Technology Jodhpur",
-        "sameAs": "https://www.iitj.ac.in/",
-      },
-      "knowsAbout": [
-        "Data Science",
-        "Artificial Intelligence",
-        "SymPy",
+      knowsAbout: [
         "Symbolic Computation",
+        "Computer Algebra",
+        "SymPy",
+        "Open-Source AI/ML",
+        "Applied Machine Learning",
+        "Systems Engineering",
+        "Distributed Systems",
+        "Rate Limiting",
+        "Cybersecurity",
+        "Information Theory",
         "Python",
         "FastAPI",
         "Redis",
-        "Distributed Rate Limiting",
-        "Machine Learning",
         "Next.js",
+        "Data Science",
+        "Artificial Intelligence",
       ],
-      "sameAs": [
+      sameAs: [
         "https://github.com/vyassoham",
-        "https://www.linkedin.com/in/vyassoham/",
+        "https://www.linkedin.com/in/cybersoham",
         "https://x.com/vyasoham",
         "https://orcid.org/0009-0007-4450-4226",
-        "https://linktr.ee/vyassoham"
+        "https://linktr.ee/vyassoham",
       ],
     },
     {
       "@type": "ItemList",
       "@id": "https://www.soham.lol/#sitelinks",
-      "name": "Portfolio Navigation & Google Sitelinks",
-      "itemListElement": [
+      name: "Portfolio Navigation & Google Sitelinks",
+      itemListElement: [
         {
           "@type": "SiteNavigationElement",
-          "position": 1,
-          "name": "Featured Engineering Projects",
-          "description":
+          position: 1,
+          name: "Featured Engineering Projects",
+          description:
             "Production-grade AI systems, rate limiters, cybersecurity analyzers, and speech pipelines built by Soham Vyas.",
-          "url": "https://www.soham.lol/projects/",
+          url: "https://www.soham.lol/projects/",
         },
         {
           "@type": "SiteNavigationElement",
-          "position": 2,
-          "name": "SymPy Open Source (GSoC 2027)",
-          "description":
-            "Upstream contributions to SymPy computer algebra system by Soham Vyas at IIT Jodhpur.",
-          "url": "https://www.soham.lol/opensource/",
+          position: 2,
+          name: "Open Source Contributions & GSoC 2027 Preparation",
+          description:
+            "Upstream contributions to SymPy, ArviZ, xarray, sktime, and CVXPY by Soham Vyas at IIT Jodhpur.",
+          url: "https://www.soham.lol/opensource/",
         },
         {
           "@type": "SiteNavigationElement",
-          "position": 3,
-          "name": "Interactive Engineering Labs",
-          "description":
+          position: 3,
+          name: "Interactive Engineering Labs",
+          description:
             "Live client-side cybersecurity entropy calculator and atomic Lua rate limiter simulator.",
-          "url": "https://www.soham.lol/labs/",
+          url: "https://www.soham.lol/labs/",
         },
         {
           "@type": "SiteNavigationElement",
-          "position": 4,
-          "name": "About Soham Vyas (IIT Jodhpur)",
-          "description":
+          position: 4,
+          name: "About Soham Vyas (IIT Jodhpur)",
+          description:
             "Academic background, Bachelor of Science (Hons) in Data Science & AI at Indian Institute of Technology Jodhpur.",
-          "url": "https://www.soham.lol/about/",
+          url: "https://www.soham.lol/about/",
         },
         {
           "@type": "SiteNavigationElement",
-          "position": 5,
-          "name": "Engineering Blog & Technical Publications",
-          "description":
+          position: 5,
+          name: "Engineering Blog & Technical Publications",
+          description:
             "Deep-dive articles on SymPy Kronecker traces, distributed rate limiting, and cryptographic entropy.",
-          "url": "https://www.soham.lol/blog/",
+          url: "https://www.soham.lol/blog/",
         },
         {
           "@type": "SiteNavigationElement",
-          "position": 6,
-          "name": "Technical Skills & Architecture",
-          "description":
+          position: 6,
+          name: "Technical Skills & Architecture",
+          description:
             "Languages, distributed systems, deep learning frameworks, and infrastructure tools.",
-          "url": "https://www.soham.lol/#skills",
+          url: "https://www.soham.lol/#skills",
         },
         {
           "@type": "SiteNavigationElement",
-          "position": 7,
-          "name": "Contact & Social Channels",
-          "description":
+          position: 7,
+          name: "Contact & Social Channels",
+          description:
             "Direct communication channels, email, GitHub, LinkedIn, and X.",
-          "url": "https://www.soham.lol/contact/",
+          url: "https://www.soham.lol/contact/",
         },
       ],
     },
@@ -246,18 +262,11 @@ export default function RootLayout({
             __html: `
               (function() {
                 try {
-                  var saved = localStorage.getItem('theme');
-                  var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-                  var theme = saved || (prefersLight ? 'light' : 'dark');
-                  if (theme === 'light') {
-                    document.documentElement.classList.remove('dark');
-                    document.documentElement.classList.add('light');
-                    document.documentElement.setAttribute('data-theme', 'light');
-                  } else {
-                    document.documentElement.classList.remove('light');
-                    document.documentElement.classList.add('dark');
-                    document.documentElement.setAttribute('data-theme', 'dark');
-                  }
+                  // Committed dark-only design system.
+                  document.documentElement.style.colorScheme = 'dark';
+                  document.documentElement.classList.remove('light');
+                  document.documentElement.classList.add('dark');
+                  document.documentElement.setAttribute('data-theme', 'dark');
                 } catch(e) {}
               })();
             `,
@@ -269,7 +278,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.variable} ${outfit.variable} font-sans antialiased bg-[#07070a] text-slate-100 min-h-screen`}
+        className={`${inter.variable} ${spaceGrotesk.variable} ${jetBrainsMono.variable} font-sans antialiased bg-[#04050a] text-slate-100 min-h-screen`}
       >
         <CustomCursor />
         <ScrollProgress />
